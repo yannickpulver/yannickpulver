@@ -1,6 +1,6 @@
 ### Hi, I'm Yannick 👋
 
-I'm living in beautiful Switzerland 🇨🇭 and spending most of my time there exploring ⛰. I'm an App developer @appswithlove, building on my own like [bonbox.io](https://bonbox.io). Doing photography 📷 (as [my website](https://yannickpulver.com).
+I'm living in beautiful Switzerland 🇨🇭 and spending most of my time there exploring ⛰. I'm an App developer @appswithlove, building on my own like [bonbox.io](https://bonbox.io). Doing photography 📷 ([my website](https://yannickpulver.com)).
 
 <!--
 **yannickpulver/yannickpulver** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
